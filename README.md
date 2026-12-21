@@ -57,3 +57,56 @@ while True:
 
     else:
         print("Invalid choice")
+
+task=2  CALCULATOR
+
+print("SIMPLE CALCULATOR")
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("1. Addition")
+print("2. Subtraction")
+print("3. Multiplication")
+print("4. Division")
+
+choice = input("Enter your choice: ")
+
+if choice == "1":
+    print("Answer =", a + b)
+
+elif choice == "2":
+    print("Answer =", a - b)
+
+elif choice == "3":
+    print("Answer =", a * b)
+
+elif choice == "4":
+    if b == 0:
+        print("Cannot divide by zero")
+    else:
+        print("Answer =", a / b)
+
+else:
+    print("Invalid choice")
+
+task=3 PASSWORD GENERATOR
+
+import random
+import string
+
+print("PASSWORD GENERATOR")
+
+length = int(input("Enter password length: "))
+
+characters = string.ascii_letters + string.digits + string.punctuation
+
+if length > 0:
+    password = ""
+
+    for i in range(length):
+        password = password + random.choice(characters)
+
+    print("Generated Password:", password)
+else:
+    print("Please enter a valid length")
